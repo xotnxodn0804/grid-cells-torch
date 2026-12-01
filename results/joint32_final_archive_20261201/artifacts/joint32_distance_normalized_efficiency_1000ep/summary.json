@@ -1,0 +1,178 @@
+{
+  "0M": {
+    "frames": 0,
+    "source_dir": "results/joint32_0m_1000ep_full",
+    "quality_counts": {
+      "First Hit::ok": 998,
+      "First Revisit::delayed_teleport_trimmed": 104,
+      "Later Revisits::delayed_teleport_trimmed": 42,
+      "First Revisit::ok": 278,
+      "Later Revisits::ok": 110,
+      "First Hit::unresolved_jump": 2,
+      "First Revisit::near_goal_start_ambiguous": 12,
+      "Later Revisits::unresolved_jump": 5,
+      "First Revisit::unresolved_jump": 12,
+      "Later Revisits::near_goal_start_ambiguous": 7
+    },
+    "First Revisit": {
+      "actions_per_meter": {
+        "n": 107,
+        "mean": 400.4636281981221,
+        "median": 275.9376735171648,
+        "std": 382.77240532968665
+      },
+      "seconds_per_meter": {
+        "n": 107,
+        "mean": 26.69757521320814,
+        "median": 18.395844901144322,
+        "std": 25.518160355312443
+      }
+    },
+    "All Revisits": {
+      "actions_per_meter": {
+        "n": 145,
+        "mean": 377.83158945123364,
+        "median": 244.86401822395302,
+        "std": 364.3597072943131
+      },
+      "seconds_per_meter": {
+        "n": 145,
+        "mean": 25.188772630082237,
+        "median": 16.324267881596867,
+        "std": 24.290647152954207
+      }
+    }
+  },
+  "~100M": {
+    "frames": 80000000,
+    "source_dir": "results/joint32_80m_1000ep_v2",
+    "quality_counts": {
+      "First Hit::ok": 995,
+      "First Revisit::ok": 552,
+      "Later Revisits::delayed_teleport_trimmed": 1504,
+      "Later Revisits::ok": 4155,
+      "First Revisit::delayed_teleport_trimmed": 210,
+      "First Revisit::unresolved_jump": 52,
+      "Later Revisits::near_goal_start_ambiguous": 202,
+      "Later Revisits::unresolved_jump": 238,
+      "First Hit::unresolved_jump": 5,
+      "First Revisit::near_goal_start_ambiguous": 15
+    },
+    "First Revisit": {
+      "actions_per_meter": {
+        "n": 711,
+        "mean": 173.06019789505672,
+        "median": 109.120804375418,
+        "std": 208.88264009781324
+      },
+      "seconds_per_meter": {
+        "n": 711,
+        "mean": 11.537346526337112,
+        "median": 7.274720291694533,
+        "std": 13.925509339854218
+      }
+    },
+    "All Revisits": {
+      "actions_per_meter": {
+        "n": 5635,
+        "mean": 132.87438810102236,
+        "median": 89.57490557789497,
+        "std": 147.94627772667542
+      },
+      "seconds_per_meter": {
+        "n": 5635,
+        "mean": 8.858292540068156,
+        "median": 5.971660371859665,
+        "std": 9.863085181778361
+      }
+    }
+  },
+  "~200M": {
+    "frames": 226572800,
+    "source_dir": "results/joint32_226m_1000ep_v2",
+    "quality_counts": {
+      "First Hit::ok": 995,
+      "First Revisit::delayed_teleport_trimmed": 206,
+      "Later Revisits::ok": 9314,
+      "Later Revisits::near_goal_start_ambiguous": 424,
+      "Later Revisits::delayed_teleport_trimmed": 3349,
+      "Later Revisits::unresolved_jump": 593,
+      "First Revisit::ok": 559,
+      "First Revisit::unresolved_jump": 41,
+      "First Hit::unresolved_jump": 5,
+      "First Revisit::near_goal_start_ambiguous": 19
+    },
+    "First Revisit": {
+      "actions_per_meter": {
+        "n": 748,
+        "mean": 71.82188848494975,
+        "median": 46.72506654683637,
+        "std": 71.0498297243355
+      },
+      "seconds_per_meter": {
+        "n": 748,
+        "mean": 4.7881258989966495,
+        "median": 3.1150044364557576,
+        "std": 4.7366553149557
+      }
+    },
+    "All Revisits": {
+      "actions_per_meter": {
+        "n": 12666,
+        "mean": 65.68928225307155,
+        "median": 46.453396001301414,
+        "std": 63.47870007970231
+      },
+      "seconds_per_meter": {
+        "n": 12666,
+        "mean": 4.379285483538104,
+        "median": 3.0968930667534273,
+        "std": 4.2319133386468195
+      }
+    }
+  },
+  "500M": {
+    "frames": 500006400,
+    "source_dir": "results/joint32_500m_1000ep",
+    "quality_counts": {
+      "First Hit::ok": 988,
+      "First Revisit::ok": 618,
+      "Later Revisits::delayed_teleport_trimmed": 3825,
+      "Later Revisits::ok": 10379,
+      "Later Revisits::near_goal_start_ambiguous": 380,
+      "First Revisit::delayed_teleport_trimmed": 222,
+      "Later Revisits::unresolved_jump": 716,
+      "First Revisit::unresolved_jump": 50,
+      "First Hit::unresolved_jump": 12,
+      "First Revisit::near_goal_start_ambiguous": 16
+    },
+    "First Revisit": {
+      "actions_per_meter": {
+        "n": 815,
+        "mean": 76.3428775911914,
+        "median": 40.4513248012896,
+        "std": 129.7751215009638
+      },
+      "seconds_per_meter": {
+        "n": 815,
+        "mean": 5.089525172746093,
+        "median": 2.6967549867526404,
+        "std": 8.651674766730919
+      }
+    },
+    "All Revisits": {
+      "actions_per_meter": {
+        "n": 14216,
+        "mean": 58.35049466702032,
+        "median": 36.722875790062076,
+        "std": 73.29353222336633
+      },
+      "seconds_per_meter": {
+        "n": 14216,
+        "mean": 3.8900329778013556,
+        "median": 2.448191719337472,
+        "std": 4.886235481557755
+      }
+    }
+  }
+}

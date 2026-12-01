@@ -1,0 +1,398 @@
+[
+  {
+    "model": "0M",
+    "checkpoint_frames": 0,
+    "source": "results/joint32_0m_1000ep_full",
+    "episodes": 1000,
+    "first_hit_episodes": 406,
+    "first_revisit_episodes": 119,
+    "first_revisit_ep_percent": 11.9,
+    "second_revisit_episodes": 31,
+    "second_revisit_ep_percent": 3.1,
+    "first_revisit_attempts": 406,
+    "first_revisit_conditional_percent": 29.310344827586206,
+    "all_revisit_successes": 164,
+    "all_revisit_attempts": 570,
+    "all_revisit_unfinished": 406,
+    "all_revisit_percent": 28.771929824561404,
+    "revisits_per_episode": 0.164,
+    "metrics": {
+      "First Revisit": {
+        "denominator": 1000,
+        "counts": {
+          "5": 21,
+          "10": 47,
+          "20": 75,
+          "40": 99,
+          "overall": 119
+        },
+        "rates_percent": {
+          "5": 2.1,
+          "10": 4.7,
+          "20": 7.5,
+          "40": 9.9,
+          "overall": 11.9
+        },
+        "mean_success_time_s": 21.471148459383755,
+        "old_full_horizon_audit": {
+          "5": {
+            "successes": 21,
+            "eligible": 394
+          },
+          "10": {
+            "successes": 45,
+            "eligible": 376
+          },
+          "20": {
+            "successes": 67,
+            "eligible": 341
+          },
+          "40": {
+            "successes": 73,
+            "eligible": 261
+          }
+        }
+      },
+      "All Revisits": {
+        "denominator": 570,
+        "counts": {
+          "5": 35,
+          "10": 70,
+          "20": 108,
+          "40": 139,
+          "overall": 164
+        },
+        "rates_percent": {
+          "5": 6.140350877192983,
+          "10": 12.280701754385966,
+          "20": 18.94736842105263,
+          "40": 24.385964912280702,
+          "overall": 28.771929824561404
+        },
+        "mean_success_time_s": 20.031707317073174,
+        "old_full_horizon_audit": {
+          "5": {
+            "successes": 35,
+            "eligible": 545
+          },
+          "10": {
+            "successes": 65,
+            "eligible": 508
+          },
+          "20": {
+            "successes": 93,
+            "eligible": 455
+          },
+          "40": {
+            "successes": 93,
+            "eligible": 333
+          }
+        }
+      }
+    },
+    "first_revisit_given_first_hit_percent": {
+      "5": 5.172413793103448,
+      "10": 11.576354679802956,
+      "20": 18.472906403940886,
+      "40": 24.38423645320197,
+      "overall": 29.310344827586206
+    }
+  },
+  {
+    "model": "~100M",
+    "checkpoint_frames": 80000000,
+    "source": "results/joint32_80m_1000ep_v2",
+    "episodes": 1000,
+    "first_hit_episodes": 829,
+    "first_revisit_episodes": 775,
+    "first_revisit_ep_percent": 77.5,
+    "second_revisit_episodes": 719,
+    "second_revisit_ep_percent": 71.9,
+    "first_revisit_attempts": 829,
+    "first_revisit_conditional_percent": 93.48612786489747,
+    "all_revisit_successes": 6104,
+    "all_revisit_attempts": 6928,
+    "all_revisit_unfinished": 824,
+    "all_revisit_percent": 88.10623556581986,
+    "revisits_per_episode": 6.104,
+    "metrics": {
+      "First Revisit": {
+        "denominator": 1000,
+        "counts": {
+          "5": 250,
+          "10": 532,
+          "20": 684,
+          "40": 754,
+          "overall": 775
+        },
+        "rates_percent": {
+          "5": 25.0,
+          "10": 53.2,
+          "20": 68.4,
+          "40": 75.4,
+          "overall": 77.5
+        },
+        "mean_success_time_s": 10.379096774193549,
+        "old_full_horizon_audit": {
+          "5": {
+            "successes": 250,
+            "eligible": 822
+          },
+          "10": {
+            "successes": 529,
+            "eligible": 815
+          },
+          "20": {
+            "successes": 661,
+            "eligible": 794
+          },
+          "40": {
+            "successes": 661,
+            "eligible": 714
+          }
+        }
+      },
+      "All Revisits": {
+        "denominator": 6928,
+        "counts": {
+          "5": 2688,
+          "10": 4876,
+          "20": 5831,
+          "40": 6068,
+          "overall": 6104
+        },
+        "rates_percent": {
+          "5": 38.79907621247113,
+          "10": 70.3810623556582,
+          "20": 84.16570438799076,
+          "40": 87.5866050808314,
+          "overall": 88.10623556581986
+        },
+        "mean_success_time_s": 7.451387068588903,
+        "old_full_horizon_audit": {
+          "5": {
+            "successes": 2617,
+            "eligible": 6445
+          },
+          "10": {
+            "successes": 4523,
+            "eligible": 5970
+          },
+          "20": {
+            "successes": 4640,
+            "eligible": 5028
+          },
+          "40": {
+            "successes": 3156,
+            "eligible": 3246
+          }
+        }
+      }
+    },
+    "first_revisit_given_first_hit_percent": {
+      "5": 30.156815440289506,
+      "10": 64.17370325693607,
+      "20": 82.50904704463208,
+      "40": 90.95295536791315,
+      "overall": 93.48612786489747
+    }
+  },
+  {
+    "model": "~200M",
+    "checkpoint_frames": 226572800,
+    "source": "results/joint32_226m_1000ep_v2",
+    "episodes": 1000,
+    "first_hit_episodes": 825,
+    "first_revisit_episodes": 808,
+    "first_revisit_ep_percent": 80.8,
+    "second_revisit_episodes": 795,
+    "second_revisit_ep_percent": 79.5,
+    "first_revisit_attempts": 825,
+    "first_revisit_conditional_percent": 97.93939393939394,
+    "all_revisit_successes": 13693,
+    "all_revisit_attempts": 14505,
+    "all_revisit_unfinished": 812,
+    "all_revisit_percent": 94.40193036883834,
+    "revisits_per_episode": 13.693,
+    "metrics": {
+      "First Revisit": {
+        "denominator": 1000,
+        "counts": {
+          "5": 615,
+          "10": 746,
+          "20": 799,
+          "40": 807,
+          "overall": 808
+        },
+        "rates_percent": {
+          "5": 61.5,
+          "10": 74.6,
+          "20": 79.9,
+          "40": 80.7,
+          "overall": 80.8
+        },
+        "mean_success_time_s": 4.334405940594059,
+        "old_full_horizon_audit": {
+          "5": {
+            "successes": 613,
+            "eligible": 816
+          },
+          "10": {
+            "successes": 741,
+            "eligible": 811
+          },
+          "20": {
+            "successes": 775,
+            "eligible": 791
+          },
+          "40": {
+            "successes": 720,
+            "eligible": 727
+          }
+        }
+      },
+      "All Revisits": {
+        "denominator": 14505,
+        "counts": {
+          "5": 11407,
+          "10": 13234,
+          "20": 13636,
+          "40": 13691,
+          "overall": 13693
+        },
+        "rates_percent": {
+          "5": 78.64184763874526,
+          "10": 91.23750430885902,
+          "20": 94.00896242674939,
+          "40": 94.38814201999311,
+          "overall": 94.40193036883834
+        },
+        "mean_success_time_s": 3.691039217118236,
+        "old_full_horizon_audit": {
+          "5": {
+            "successes": 11024,
+            "eligible": 13470
+          },
+          "10": {
+            "successes": 11911,
+            "eligible": 12440
+          },
+          "20": {
+            "successes": 10303,
+            "eligible": 10391
+          },
+          "40": {
+            "successes": 6409,
+            "eligible": 6426
+          }
+        }
+      }
+    },
+    "first_revisit_given_first_hit_percent": {
+      "5": 74.54545454545455,
+      "10": 90.42424242424242,
+      "20": 96.84848484848484,
+      "40": 97.81818181818181,
+      "overall": 97.93939393939394
+    }
+  },
+  {
+    "model": "500M",
+    "checkpoint_frames": 500006400,
+    "source": "results/joint32_500m_1000ep",
+    "episodes": 1000,
+    "first_hit_episodes": 907,
+    "first_revisit_episodes": 875,
+    "first_revisit_ep_percent": 87.5,
+    "second_revisit_episodes": 854,
+    "second_revisit_ep_percent": 85.4,
+    "first_revisit_attempts": 906,
+    "first_revisit_conditional_percent": 96.57836644591612,
+    "all_revisit_successes": 15322,
+    "all_revisit_attempts": 16206,
+    "all_revisit_unfinished": 884,
+    "all_revisit_percent": 94.54523016166851,
+    "revisits_per_episode": 15.322,
+    "metrics": {
+      "First Revisit": {
+        "denominator": 1000,
+        "counts": {
+          "5": 678,
+          "10": 791,
+          "20": 850,
+          "40": 871,
+          "overall": 875
+        },
+        "rates_percent": {
+          "5": 67.8,
+          "10": 79.1,
+          "20": 85.0,
+          "40": 87.1,
+          "overall": 87.5
+        },
+        "mean_success_time_s": 4.6735999999999995,
+        "old_full_horizon_audit": {
+          "5": {
+            "successes": 673,
+            "eligible": 896
+          },
+          "10": {
+            "successes": 781,
+            "eligible": 890
+          },
+          "20": {
+            "successes": 798,
+            "eligible": 846
+          },
+          "40": {
+            "successes": 746,
+            "eligible": 770
+          }
+        }
+      },
+      "All Revisits": {
+        "denominator": 16206,
+        "counts": {
+          "5": 13102,
+          "10": 14765,
+          "20": 15212,
+          "40": 15307,
+          "overall": 15322
+        },
+        "rates_percent": {
+          "5": 80.84660002468222,
+          "10": 91.10823151919043,
+          "20": 93.86646920893496,
+          "40": 94.45267184993213,
+          "overall": 94.54523016166851
+        },
+        "mean_success_time_s": 3.483640081799591,
+        "old_full_horizon_audit": {
+          "5": {
+            "successes": 12575,
+            "eligible": 14997
+          },
+          "10": {
+            "successes": 13130,
+            "eligible": 13792
+          },
+          "20": {
+            "successes": 11285,
+            "eligible": 11454
+          },
+          "40": {
+            "successes": 7082,
+            "eligible": 7130
+          }
+        }
+      }
+    },
+    "first_revisit_given_first_hit_percent": {
+      "5": 74.75192943770672,
+      "10": 87.21058434399119,
+      "20": 93.71554575523705,
+      "40": 96.03087100330761,
+      "overall": 96.47188533627343
+    }
+  }
+]

@@ -1,0 +1,192 @@
+{
+  "checkpoint_frames": 0,
+  "checkpoint": "results/joint32_0m_1000ep_full/reconstructed_0m.pt",
+  "provenance": {
+    "baseline": "reconstructed",
+    "seed": 42,
+    "initial_checkpoint": "data/checkpoints/grid1350_online_B_seq_run1/grid_78k_analysis.pt",
+    "initial_sha256": "31ef86f71273e2fa00a15e3da2896ef12524c3a141d9eb079a5a83858c43a586",
+    "reference_checkpoint": "data/checkpoints/joint_nav_32actors_200m/latest_backup_169m.pt",
+    "torch_version": "2.14.1+cu130",
+    "device": "cuda",
+    "torch_threads": 2
+  },
+  "episodes": 1000,
+  "goal_memory": "on",
+  "vision_rate": 0.05,
+  "renderer": "software",
+  "seeds": [
+    70000,
+    80000,
+    90000
+  ],
+  "behavior": {
+    "episodes": 1000,
+    "mean_goals_per_episode": 0.57,
+    "median_goals_per_episode": 0.0,
+    "total_goals": 570,
+    "first_hit_success_rate": 0.406,
+    "mean_first_hit_actions_success_only": 564.6477832512315,
+    "mean_first_hit_seconds_success_only": 37.6431855500821,
+    "total_revisits": 164,
+    "no_goal_episodes": 594
+  },
+  "first_hit_horizons": {
+    "75": {
+      "successes": 39,
+      "episodes": 1000,
+      "rate": 0.039
+    },
+    "150": {
+      "successes": 83,
+      "episodes": 1000,
+      "rate": 0.083
+    },
+    "300": {
+      "successes": 137,
+      "episodes": 1000,
+      "rate": 0.137
+    },
+    "600": {
+      "successes": 226,
+      "episodes": 1000,
+      "rate": 0.226
+    },
+    "1350": {
+      "successes": 406,
+      "episodes": 1000,
+      "rate": 0.406
+    }
+  },
+  "first_revisit_horizons": {
+    "75": {
+      "legacy": {
+        "actions": 75,
+        "seconds": 5.0,
+        "successes": 21,
+        "observable_attempts": 394,
+        "censored_early": 12,
+        "rate": 0.0532994923857868
+      },
+      "full_horizon_at_start": {
+        "eligible": 394,
+        "successes": 21,
+        "rate": 0.0532994923857868
+      }
+    },
+    "150": {
+      "legacy": {
+        "actions": 150,
+        "seconds": 10.0,
+        "successes": 47,
+        "observable_attempts": 378,
+        "censored_early": 28,
+        "rate": 0.12433862433862433
+      },
+      "full_horizon_at_start": {
+        "eligible": 376,
+        "successes": 45,
+        "rate": 0.1196808510638298
+      }
+    },
+    "300": {
+      "legacy": {
+        "actions": 300,
+        "seconds": 20.0,
+        "successes": 75,
+        "observable_attempts": 349,
+        "censored_early": 57,
+        "rate": 0.2148997134670487
+      },
+      "full_horizon_at_start": {
+        "eligible": 341,
+        "successes": 67,
+        "rate": 0.19648093841642228
+      }
+    },
+    "600": {
+      "legacy": {
+        "actions": 600,
+        "seconds": 40.0,
+        "successes": 99,
+        "observable_attempts": 287,
+        "censored_early": 119,
+        "rate": 0.34494773519163763
+      },
+      "full_horizon_at_start": {
+        "eligible": 261,
+        "successes": 73,
+        "rate": 0.2796934865900383
+      }
+    }
+  },
+  "all_revisit_horizons": {
+    "75": {
+      "legacy": {
+        "actions": 75,
+        "seconds": 5.0,
+        "successes": 35,
+        "observable_attempts": 545,
+        "censored_early": 25,
+        "rate": 0.06422018348623854
+      },
+      "full_horizon_at_start": {
+        "eligible": 545,
+        "successes": 35,
+        "rate": 0.06422018348623854
+      }
+    },
+    "150": {
+      "legacy": {
+        "actions": 150,
+        "seconds": 10.0,
+        "successes": 70,
+        "observable_attempts": 513,
+        "censored_early": 57,
+        "rate": 0.1364522417153996
+      },
+      "full_horizon_at_start": {
+        "eligible": 508,
+        "successes": 65,
+        "rate": 0.1279527559055118
+      }
+    },
+    "300": {
+      "legacy": {
+        "actions": 300,
+        "seconds": 20.0,
+        "successes": 108,
+        "observable_attempts": 470,
+        "censored_early": 100,
+        "rate": 0.2297872340425532
+      },
+      "full_horizon_at_start": {
+        "eligible": 455,
+        "successes": 93,
+        "rate": 0.2043956043956044
+      }
+    },
+    "600": {
+      "legacy": {
+        "actions": 600,
+        "seconds": 40.0,
+        "successes": 139,
+        "observable_attempts": 379,
+        "censored_early": 191,
+        "rate": 0.36675461741424803
+      },
+      "full_horizon_at_start": {
+        "eligible": 333,
+        "successes": 93,
+        "rate": 0.27927927927927926
+      }
+    }
+  },
+  "goal_axis_median_hit_distance_m": {
+    "1": 1.1623757282482194,
+    "-1": 0.1260969361083999
+  },
+  "goal_y_sign": -1,
+  "activations": "activations/episode_XXXX.npy; see activation_manifest.json",
+  "note": "Step CSV contains true yaw, pre-action position, post-action position, goal, action and reward for later heading/trajectory analysis. Episode-clustered uncertainty and heading analysis not performed by this script."
+}

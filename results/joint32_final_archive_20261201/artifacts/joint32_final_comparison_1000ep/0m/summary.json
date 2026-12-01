@@ -1,0 +1,1017 @@
+{
+  "source": "results/joint32_0m_1000ep_full",
+  "metadata": {
+    "checkpoint_frames": 0,
+    "checkpoint": "results/joint32_0m_1000ep_full/reconstructed_0m.pt",
+    "provenance": {
+      "baseline": "reconstructed",
+      "seed": 42,
+      "initial_checkpoint": "data/checkpoints/grid1350_online_B_seq_run1/grid_78k_analysis.pt",
+      "initial_sha256": "31ef86f71273e2fa00a15e3da2896ef12524c3a141d9eb079a5a83858c43a586",
+      "reference_checkpoint": "data/checkpoints/joint_nav_32actors_200m/latest_backup_169m.pt",
+      "torch_version": "2.14.1+cu130",
+      "device": "cuda",
+      "torch_threads": 2
+    },
+    "episodes": 1000,
+    "goal_memory": "on",
+    "vision_rate": 0.05,
+    "renderer": "software",
+    "seeds": [
+      70000,
+      80000,
+      90000
+    ],
+    "behavior": {
+      "episodes": 1000,
+      "mean_goals_per_episode": 0.57,
+      "median_goals_per_episode": 0.0,
+      "total_goals": 570,
+      "first_hit_success_rate": 0.406,
+      "mean_first_hit_actions_success_only": 564.6477832512315,
+      "mean_first_hit_seconds_success_only": 37.6431855500821,
+      "total_revisits": 164,
+      "no_goal_episodes": 594
+    },
+    "first_hit_horizons": {
+      "75": {
+        "successes": 39,
+        "episodes": 1000,
+        "rate": 0.039
+      },
+      "150": {
+        "successes": 83,
+        "episodes": 1000,
+        "rate": 0.083
+      },
+      "300": {
+        "successes": 137,
+        "episodes": 1000,
+        "rate": 0.137
+      },
+      "600": {
+        "successes": 226,
+        "episodes": 1000,
+        "rate": 0.226
+      },
+      "1350": {
+        "successes": 406,
+        "episodes": 1000,
+        "rate": 0.406
+      }
+    },
+    "first_revisit_horizons": {
+      "75": {
+        "legacy": {
+          "actions": 75,
+          "seconds": 5.0,
+          "successes": 21,
+          "observable_attempts": 394,
+          "censored_early": 12,
+          "rate": 0.0532994923857868
+        },
+        "full_horizon_at_start": {
+          "eligible": 394,
+          "successes": 21,
+          "rate": 0.0532994923857868
+        }
+      },
+      "150": {
+        "legacy": {
+          "actions": 150,
+          "seconds": 10.0,
+          "successes": 47,
+          "observable_attempts": 378,
+          "censored_early": 28,
+          "rate": 0.12433862433862433
+        },
+        "full_horizon_at_start": {
+          "eligible": 376,
+          "successes": 45,
+          "rate": 0.1196808510638298
+        }
+      },
+      "300": {
+        "legacy": {
+          "actions": 300,
+          "seconds": 20.0,
+          "successes": 75,
+          "observable_attempts": 349,
+          "censored_early": 57,
+          "rate": 0.2148997134670487
+        },
+        "full_horizon_at_start": {
+          "eligible": 341,
+          "successes": 67,
+          "rate": 0.19648093841642228
+        }
+      },
+      "600": {
+        "legacy": {
+          "actions": 600,
+          "seconds": 40.0,
+          "successes": 99,
+          "observable_attempts": 287,
+          "censored_early": 119,
+          "rate": 0.34494773519163763
+        },
+        "full_horizon_at_start": {
+          "eligible": 261,
+          "successes": 73,
+          "rate": 0.2796934865900383
+        }
+      }
+    },
+    "all_revisit_horizons": {
+      "75": {
+        "legacy": {
+          "actions": 75,
+          "seconds": 5.0,
+          "successes": 35,
+          "observable_attempts": 545,
+          "censored_early": 25,
+          "rate": 0.06422018348623854
+        },
+        "full_horizon_at_start": {
+          "eligible": 545,
+          "successes": 35,
+          "rate": 0.06422018348623854
+        }
+      },
+      "150": {
+        "legacy": {
+          "actions": 150,
+          "seconds": 10.0,
+          "successes": 70,
+          "observable_attempts": 513,
+          "censored_early": 57,
+          "rate": 0.1364522417153996
+        },
+        "full_horizon_at_start": {
+          "eligible": 508,
+          "successes": 65,
+          "rate": 0.1279527559055118
+        }
+      },
+      "300": {
+        "legacy": {
+          "actions": 300,
+          "seconds": 20.0,
+          "successes": 108,
+          "observable_attempts": 470,
+          "censored_early": 100,
+          "rate": 0.2297872340425532
+        },
+        "full_horizon_at_start": {
+          "eligible": 455,
+          "successes": 93,
+          "rate": 0.2043956043956044
+        }
+      },
+      "600": {
+        "legacy": {
+          "actions": 600,
+          "seconds": 40.0,
+          "successes": 139,
+          "observable_attempts": 379,
+          "censored_early": 191,
+          "rate": 0.36675461741424803
+        },
+        "full_horizon_at_start": {
+          "eligible": 333,
+          "successes": 93,
+          "rate": 0.27927927927927926
+        }
+      }
+    },
+    "goal_axis_median_hit_distance_m": {
+      "1": 1.1623757282482194,
+      "-1": 0.1260969361083999
+    },
+    "goal_y_sign": -1,
+    "activations": "activations/episode_XXXX.npy; see activation_manifest.json",
+    "note": "Step CSV contains true yaw, pre-action position, post-action position, goal, action and reward for later heading/trajectory analysis. Episode-clustered uncertainty and heading analysis not performed by this script."
+  },
+  "episodes": 1000,
+  "goals_per_trial": 0.57,
+  "first_hit_success": 0.406,
+  "no_goal_episodes": 594,
+  "mean_first_hit_time_s": 37.64318555008211,
+  "horizons": {
+    "First Hit": {
+      "5": {
+        "full_horizon_at_start": {
+          "successes": 39,
+          "eligible": 1000,
+          "rate": 0.039
+        },
+        "legacy": {
+          "successes": 39,
+          "eligible": 1000,
+          "rate": 0.039
+        }
+      },
+      "10": {
+        "full_horizon_at_start": {
+          "successes": 83,
+          "eligible": 1000,
+          "rate": 0.083
+        },
+        "legacy": {
+          "successes": 83,
+          "eligible": 1000,
+          "rate": 0.083
+        }
+      },
+      "20": {
+        "full_horizon_at_start": {
+          "successes": 137,
+          "eligible": 1000,
+          "rate": 0.137
+        },
+        "legacy": {
+          "successes": 137,
+          "eligible": 1000,
+          "rate": 0.137
+        }
+      },
+      "40": {
+        "full_horizon_at_start": {
+          "successes": 226,
+          "eligible": 1000,
+          "rate": 0.226
+        },
+        "legacy": {
+          "successes": 226,
+          "eligible": 1000,
+          "rate": 0.226
+        }
+      },
+      "90": {
+        "full_horizon_at_start": {
+          "successes": 406,
+          "eligible": 1000,
+          "rate": 0.406
+        },
+        "legacy": {
+          "successes": 406,
+          "eligible": 1000,
+          "rate": 0.406
+        }
+      }
+    },
+    "First Revisit": {
+      "5": {
+        "full_horizon_at_start": {
+          "successes": 21,
+          "eligible": 394,
+          "rate": 0.0532994923857868,
+          "excluded": 12
+        },
+        "legacy": {
+          "successes": 21,
+          "eligible": 394,
+          "rate": 0.0532994923857868,
+          "excluded": 12
+        }
+      },
+      "10": {
+        "full_horizon_at_start": {
+          "successes": 45,
+          "eligible": 376,
+          "rate": 0.1196808510638298,
+          "excluded": 30
+        },
+        "legacy": {
+          "successes": 47,
+          "eligible": 378,
+          "rate": 0.12433862433862433,
+          "excluded": 28
+        }
+      },
+      "20": {
+        "full_horizon_at_start": {
+          "successes": 67,
+          "eligible": 341,
+          "rate": 0.19648093841642228,
+          "excluded": 65
+        },
+        "legacy": {
+          "successes": 75,
+          "eligible": 349,
+          "rate": 0.2148997134670487,
+          "excluded": 57
+        }
+      },
+      "40": {
+        "full_horizon_at_start": {
+          "successes": 73,
+          "eligible": 261,
+          "rate": 0.2796934865900383,
+          "excluded": 145
+        },
+        "legacy": {
+          "successes": 99,
+          "eligible": 287,
+          "rate": 0.34494773519163763,
+          "excluded": 119
+        }
+      }
+    },
+    "All Revisits": {
+      "5": {
+        "full_horizon_at_start": {
+          "successes": 35,
+          "eligible": 545,
+          "rate": 0.06422018348623854,
+          "excluded": 25
+        },
+        "legacy": {
+          "successes": 35,
+          "eligible": 545,
+          "rate": 0.06422018348623854,
+          "excluded": 25
+        }
+      },
+      "10": {
+        "full_horizon_at_start": {
+          "successes": 65,
+          "eligible": 508,
+          "rate": 0.1279527559055118,
+          "excluded": 62
+        },
+        "legacy": {
+          "successes": 70,
+          "eligible": 513,
+          "rate": 0.1364522417153996,
+          "excluded": 57
+        }
+      },
+      "20": {
+        "full_horizon_at_start": {
+          "successes": 93,
+          "eligible": 455,
+          "rate": 0.2043956043956044,
+          "excluded": 115
+        },
+        "legacy": {
+          "successes": 108,
+          "eligible": 470,
+          "rate": 0.2297872340425532,
+          "excluded": 100
+        }
+      },
+      "40": {
+        "full_horizon_at_start": {
+          "successes": 93,
+          "eligible": 333,
+          "rate": 0.27927927927927926,
+          "excluded": 237
+        },
+        "legacy": {
+          "successes": 139,
+          "eligible": 379,
+          "rate": 0.36675461741424803,
+          "excluded": 191
+        }
+      }
+    }
+  },
+  "efficiency": {
+    "First Hit": {
+      "usable_successes": 404,
+      "endpoint_efficiency": {
+        "n": 404,
+        "mean": 0.1425867810406204,
+        "median": 0.08270620142503948
+      },
+      "distance_per_action_cm": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "observed_progress_per_action_cm": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "raw_success_time_s": {
+        "n": 406,
+        "mean": 37.64318555008211,
+        "median": 32.233333333333334
+      },
+      "distance_bins": [
+        {
+          "range_m": [
+            0,
+            0.5
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        {
+          "range_m": [
+            0.5,
+            1
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        {
+          "range_m": [
+            1,
+            1.5
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        {
+          "range_m": [
+            1.5,
+            2
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        {
+          "range_m": [
+            2,
+            2.5
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        {
+          "range_m": [
+            2.5,
+            3
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        {
+          "range_m": [
+            3,
+            4
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        }
+      ]
+    },
+    "First Revisit": {
+      "usable_successes": 107,
+      "endpoint_efficiency": {
+        "n": 107,
+        "mean": 0.19506589171157265,
+        "median": 0.13727020097101478
+      },
+      "distance_per_action_cm": {
+        "n": 107,
+        "mean": 0.567151852186018,
+        "median": 0.3624006781146521
+      },
+      "observed_progress_per_action_cm": {
+        "n": 107,
+        "mean": 0.4380437331751446,
+        "median": 0.3250891777747105
+      },
+      "raw_success_time_s": {
+        "n": 119,
+        "mean": 21.47114845938375,
+        "median": 14.533333333333333
+      },
+      "distance_bins": [
+        {
+          "range_m": [
+            0,
+            0.5
+          ],
+          "distance_per_action_cm": {
+            "n": 20,
+            "mean": 1.0631049980322822,
+            "median": 0.3050311731854399
+          }
+        },
+        {
+          "range_m": [
+            0.5,
+            1
+          ],
+          "distance_per_action_cm": {
+            "n": 47,
+            "mean": 0.43664676042354,
+            "median": 0.3950957024323509
+          }
+        },
+        {
+          "range_m": [
+            1,
+            1.5
+          ],
+          "distance_per_action_cm": {
+            "n": 23,
+            "mean": 0.5366814586188928,
+            "median": 0.4254881436651112
+          }
+        },
+        {
+          "range_m": [
+            1.5,
+            2
+          ],
+          "distance_per_action_cm": {
+            "n": 15,
+            "mean": 0.37850801951065516,
+            "median": 0.32966910706694114
+          }
+        },
+        {
+          "range_m": [
+            2,
+            2.5
+          ],
+          "distance_per_action_cm": {
+            "n": 2,
+            "mean": 0.4397283212287718,
+            "median": 0.4397283212287718
+          }
+        },
+        {
+          "range_m": [
+            2.5,
+            3
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        {
+          "range_m": [
+            3,
+            4
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        }
+      ]
+    },
+    "All Revisits": {
+      "usable_successes": 145,
+      "endpoint_efficiency": {
+        "n": 145,
+        "mean": 0.20860148351682298,
+        "median": 0.14928579803228914
+      },
+      "distance_per_action_cm": {
+        "n": 145,
+        "mean": 0.6202239829200401,
+        "median": 0.4083899330139222
+      },
+      "observed_progress_per_action_cm": {
+        "n": 145,
+        "mean": 0.46303769185431054,
+        "median": 0.33055092608450215
+      },
+      "raw_success_time_s": {
+        "n": 164,
+        "mean": 20.03170731707317,
+        "median": 12.233333333333334
+      },
+      "distance_bins": [
+        {
+          "range_m": [
+            0,
+            0.5
+          ],
+          "distance_per_action_cm": {
+            "n": 27,
+            "mean": 1.1054989238739008,
+            "median": 0.3236597863228182
+          }
+        },
+        {
+          "range_m": [
+            0.5,
+            1
+          ],
+          "distance_per_action_cm": {
+            "n": 66,
+            "mean": 0.5102096478147723,
+            "median": 0.4412479643549872
+          }
+        },
+        {
+          "range_m": [
+            1,
+            1.5
+          ],
+          "distance_per_action_cm": {
+            "n": 32,
+            "mean": 0.5807684992962985,
+            "median": 0.46045529376750816
+          }
+        },
+        {
+          "range_m": [
+            1.5,
+            2
+          ],
+          "distance_per_action_cm": {
+            "n": 18,
+            "mean": 0.38589562239424624,
+            "median": 0.3427075541088713
+          }
+        },
+        {
+          "range_m": [
+            2,
+            2.5
+          ],
+          "distance_per_action_cm": {
+            "n": 2,
+            "mean": 0.4397283212287718,
+            "median": 0.4397283212287718
+          }
+        },
+        {
+          "range_m": [
+            2.5,
+            3
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        {
+          "range_m": [
+            3,
+            4
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        }
+      ]
+    },
+    "Later Revisits": {
+      "usable_successes": 38,
+      "endpoint_efficiency": {
+        "n": 38,
+        "mean": 0.246714860442133,
+        "median": 0.20349145364680032
+      },
+      "distance_per_action_cm": {
+        "n": 38,
+        "mean": 0.7696639299868919,
+        "median": 0.5082663643833449
+      },
+      "observed_progress_per_action_cm": {
+        "n": 38,
+        "mean": 0.5334154176088044,
+        "median": 0.43592611488633026
+      },
+      "raw_success_time_s": {
+        "n": 45,
+        "mean": 16.225185185185186,
+        "median": 9.8
+      },
+      "distance_bins": [
+        {
+          "range_m": [
+            0,
+            0.5
+          ],
+          "distance_per_action_cm": {
+            "n": 7,
+            "mean": 1.2266244262785257,
+            "median": 0.33378201927729084
+          }
+        },
+        {
+          "range_m": [
+            0.5,
+            1
+          ],
+          "distance_per_action_cm": {
+            "n": 19,
+            "mean": 0.6921810008351893,
+            "median": 0.5550945345966006
+          }
+        },
+        {
+          "range_m": [
+            1,
+            1.5
+          ],
+          "distance_per_action_cm": {
+            "n": 9,
+            "mean": 0.6934353810274463,
+            "median": 0.5183971290397218
+          }
+        },
+        {
+          "range_m": [
+            1.5,
+            2
+          ],
+          "distance_per_action_cm": {
+            "n": 3,
+            "mean": 0.4228336368122019,
+            "median": 0.49988082547333634
+          }
+        },
+        {
+          "range_m": [
+            2,
+            2.5
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        {
+          "range_m": [
+            2.5,
+            3
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        },
+        {
+          "range_m": [
+            3,
+            4
+          ],
+          "distance_per_action_cm": {
+            "n": 0,
+            "mean": null,
+            "median": null
+          }
+        }
+      ]
+    }
+  },
+  "quality_counts": {
+    "First Hit::ok": 998,
+    "First Revisit::delayed_teleport_trimmed": 104,
+    "Later Revisits::delayed_teleport_trimmed": 42,
+    "First Revisit::ok": 278,
+    "Later Revisits::ok": 110,
+    "First Hit::unresolved_jump": 2,
+    "First Revisit::near_goal_start_ambiguous": 12,
+    "Later Revisits::unresolved_jump": 5,
+    "First Revisit::unresolved_jump": 12,
+    "Later Revisits::near_goal_start_ambiguous": 7
+  },
+  "eligible_triplet_episodes": 22,
+  "selected_episodes": [
+    109,
+    592,
+    229
+  ],
+  "selected_paths": [
+    {
+      "episode": 109,
+      "attempt": 0,
+      "phase": "First Hit",
+      "success": 1,
+      "raw_start_action": 1,
+      "analysis_start_action": 1,
+      "trim_actions": 0,
+      "duration_actions": 150,
+      "duration_seconds": 10.0,
+      "available_actions": 1350,
+      "raw_initial_distance_m": 0.5723853559781803,
+      "initial_distance_m": 0.5723853559781803,
+      "final_observed_distance_m": 0.11160072123266523,
+      "path_length_m": 3.6079846782047853,
+      "direct_endpoint_distance_m": 0.5884677032811151,
+      "path_efficiency": 0.16310149730844126,
+      "radial_efficiency": 0.1277124699362045,
+      "quality": "ok",
+      "usable": 1,
+      "goal_x": 0.625,
+      "goal_y": 0.375
+    },
+    {
+      "episode": 109,
+      "attempt": 1,
+      "phase": "First Revisit",
+      "success": 1,
+      "raw_start_action": 151,
+      "analysis_start_action": 151,
+      "trim_actions": 0,
+      "duration_actions": 208,
+      "duration_seconds": 13.866666666666667,
+      "available_actions": 1200,
+      "raw_initial_distance_m": 0.5774196187386688,
+      "initial_distance_m": 0.5774196187386688,
+      "final_observed_distance_m": 0.1157211740829357,
+      "path_length_m": 4.82612847263535,
+      "direct_endpoint_distance_m": 0.46229402989124746,
+      "path_efficiency": 0.0957898308162542,
+      "radial_efficiency": 0.09566642232456331,
+      "quality": "ok",
+      "usable": 1,
+      "goal_x": 0.625,
+      "goal_y": 0.375
+    },
+    {
+      "episode": 109,
+      "attempt": 2,
+      "phase": "Later Revisits",
+      "success": 1,
+      "raw_start_action": 359,
+      "analysis_start_action": 359,
+      "trim_actions": 0,
+      "duration_actions": 142,
+      "duration_seconds": 9.466666666666667,
+      "available_actions": 992,
+      "raw_initial_distance_m": 0.7500166664496972,
+      "initial_distance_m": 0.7500166664496972,
+      "final_observed_distance_m": 0.12292766649701828,
+      "path_length_m": 3.252442391420517,
+      "direct_endpoint_distance_m": 0.6892605426672873,
+      "path_efficiency": 0.21192090734195912,
+      "radial_efficiency": 0.19280556716603223,
+      "quality": "ok",
+      "usable": 1,
+      "goal_x": 0.625,
+      "goal_y": 0.375
+    },
+    {
+      "episode": 592,
+      "attempt": 0,
+      "phase": "First Hit",
+      "success": 1,
+      "raw_start_action": 1,
+      "analysis_start_action": 1,
+      "trim_actions": 0,
+      "duration_actions": 1008,
+      "duration_seconds": 67.2,
+      "available_actions": 1350,
+      "raw_initial_distance_m": 0.3505887814005317,
+      "initial_distance_m": 0.3505887814005317,
+      "final_observed_distance_m": 0.10428903230578788,
+      "path_length_m": 25.492068739677393,
+      "direct_endpoint_distance_m": 0.36825698880740865,
+      "path_efficiency": 0.014445943660674006,
+      "radial_efficiency": 0.009661818803720234,
+      "quality": "ok",
+      "usable": 1,
+      "goal_x": 0.875,
+      "goal_y": -0.125
+    },
+    {
+      "episode": 592,
+      "attempt": 1,
+      "phase": "First Revisit",
+      "success": 1,
+      "raw_start_action": 1009,
+      "analysis_start_action": 1009,
+      "trim_actions": 0,
+      "duration_actions": 102,
+      "duration_seconds": 6.8,
+      "available_actions": 342,
+      "raw_initial_distance_m": 0.5402372341011398,
+      "initial_distance_m": 0.5402372341011398,
+      "final_observed_distance_m": 0.12768184270773142,
+      "path_length_m": 2.42327544719954,
+      "direct_endpoint_distance_m": 0.41724409752422176,
+      "path_efficiency": 0.1721818697937992,
+      "radial_efficiency": 0.1702470067404753,
+      "quality": "ok",
+      "usable": 1,
+      "goal_x": 0.875,
+      "goal_y": -0.125
+    },
+    {
+      "episode": 592,
+      "attempt": 2,
+      "phase": "Later Revisits",
+      "success": 1,
+      "raw_start_action": 1111,
+      "analysis_start_action": 1112,
+      "trim_actions": 1,
+      "duration_actions": 42,
+      "duration_seconds": 2.8,
+      "available_actions": 239,
+      "raw_initial_distance_m": 0.1381688324904838,
+      "initial_distance_m": 0.21597166338288598,
+      "final_observed_distance_m": 0.15739972230309685,
+      "path_length_m": 1.0124363078041931,
+      "direct_endpoint_distance_m": 0.16126100779048838,
+      "path_efficiency": 0.1592801508079425,
+      "radial_efficiency": 0.05785246995618123,
+      "quality": "delayed_teleport_trimmed",
+      "usable": 1,
+      "goal_x": 0.875,
+      "goal_y": -0.125
+    },
+    {
+      "episode": 229,
+      "attempt": 0,
+      "phase": "First Hit",
+      "success": 1,
+      "raw_start_action": 1,
+      "analysis_start_action": 1,
+      "trim_actions": 0,
+      "duration_actions": 287,
+      "duration_seconds": 19.133333333333333,
+      "available_actions": 1350,
+      "raw_initial_distance_m": 1.6700018879421494,
+      "initial_distance_m": 1.6700018879421494,
+      "final_observed_distance_m": 0.1625057688551819,
+      "path_length_m": 7.13157967687837,
+      "direct_endpoint_distance_m": 1.6007149708227388,
+      "path_efficiency": 0.22445447479364106,
+      "radial_efficiency": 0.21138319802756908,
+      "quality": "ok",
+      "usable": 1,
+      "goal_x": -0.375,
+      "goal_y": 1.125
+    },
+    {
+      "episode": 229,
+      "attempt": 1,
+      "phase": "First Revisit",
+      "success": 1,
+      "raw_start_action": 288,
+      "analysis_start_action": 289,
+      "trim_actions": 1,
+      "duration_actions": 182,
+      "duration_seconds": 12.133333333333333,
+      "available_actions": 1062,
+      "raw_initial_distance_m": 0.1290148744503204,
+      "initial_distance_m": 1.7398932010457175,
+      "final_observed_distance_m": 0.1442809833104273,
+      "path_length_m": 5.597176156696317,
+      "direct_endpoint_distance_m": 1.6309903184690675,
+      "path_efficiency": 0.2913952094428532,
+      "radial_efficiency": 0.28507450419017827,
+      "quality": "delayed_teleport_trimmed",
+      "usable": 1,
+      "goal_x": -0.375,
+      "goal_y": 1.125
+    },
+    {
+      "episode": 229,
+      "attempt": 2,
+      "phase": "Later Revisits",
+      "success": 1,
+      "raw_start_action": 471,
+      "analysis_start_action": 472,
+      "trim_actions": 1,
+      "duration_actions": 277,
+      "duration_seconds": 18.466666666666665,
+      "available_actions": 879,
+      "raw_initial_distance_m": 0.12309649358836704,
+      "initial_distance_m": 1.4359600474400294,
+      "final_observed_distance_m": 0.15682052627413498,
+      "path_length_m": 7.495200728404962,
+      "direct_endpoint_distance_m": 1.5217645134243278,
+      "path_efficiency": 0.20303185579236266,
+      "radial_efficiency": 0.17066114271206523,
+      "quality": "delayed_teleport_trimmed",
+      "usable": 1,
+      "goal_x": -0.375,
+      "goal_y": 1.125
+    }
+  ]
+}

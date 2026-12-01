@@ -1,0 +1,88 @@
+{
+  "checkpoint_frames": 500006400,
+  "checkpoint": "data/checkpoints/joint_nav_32actors_200m/latest_backup_500m.pt",
+  "reference_checkpoint": "data/checkpoints/joint_nav_32actors_200m/latest_backup_226m.pt",
+  "renderer": "software",
+  "episodes": 100,
+  "samples": 135000,
+  "occupied_bins": 400,
+  "bins_with_at_least_20_samples": 395,
+  "mean_bins_per_episode": 200.98,
+  "goal_hits": 1746,
+  "vision_rate": 0.05,
+  "actual_vision_fraction": 0.06477037037037037,
+  "seeds": [
+    70000,
+    80000,
+    90000
+  ],
+  "valid_mean": 512,
+  "mean_gt_037": 6,
+  "mean_gt_037_and_split_half_ge_05": 6,
+  "minmax_gt_037_and_split_half_ge_05": 0,
+  "stability_cutoff_caution": "0.5 is an exploratory descriptive stability cutoff, not significance.",
+  "minmax_gt_037": 0,
+  "top10": [
+    {
+      "unit": 128,
+      "mean": 0.4130129248326777,
+      "minmax": 0.07732127977551127,
+      "split_half_r": 0.9809610252595812
+    },
+    {
+      "unit": 39,
+      "mean": 0.4010548172744473,
+      "minmax": 0.002075522006276337,
+      "split_half_r": 0.9890989726163056
+    },
+    {
+      "unit": 91,
+      "mean": 0.39922290477621886,
+      "minmax": 0.06565359920723679,
+      "split_half_r": 0.9878354850183584
+    },
+    {
+      "unit": 456,
+      "mean": 0.37922695761074066,
+      "minmax": 0.09985034895113115,
+      "split_half_r": 0.984746587210961
+    },
+    {
+      "unit": 182,
+      "mean": 0.37808846957435666,
+      "minmax": 0.003919707145285868,
+      "split_half_r": 0.9851692644090467
+    },
+    {
+      "unit": 64,
+      "mean": 0.3776541015235839,
+      "minmax": 0.03528953927493153,
+      "split_half_r": 0.9888866283734987
+    },
+    {
+      "unit": 469,
+      "mean": 0.36949132387089556,
+      "minmax": 0.07865969371555157,
+      "split_half_r": 0.9820596157457667
+    },
+    {
+      "unit": 318,
+      "mean": 0.3585534873613287,
+      "minmax": 0.05437609963949583,
+      "split_half_r": 0.9851055993538556
+    },
+    {
+      "unit": 119,
+      "mean": 0.35708042588565825,
+      "minmax": 0.158891469688319,
+      "split_half_r": 0.9812924936142895
+    },
+    {
+      "unit": 452,
+      "mean": 0.33752210354595347,
+      "minmax": 0.04370342077829597,
+      "split_half_r": 0.9757287263587283
+    }
+  ],
+  "caution": "Descriptive screening only, no shuffle significance. 500M policy trajectories; not a matched-path cross-checkpoint comparison. Signed linear bottleneck, raw occupancy-normalized maps, original scorer. Vision mask RNG follows behavior evaluator."
+}

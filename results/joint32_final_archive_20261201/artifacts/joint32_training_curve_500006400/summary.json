@@ -1,0 +1,42 @@
+{
+  "target_frame": 500006400,
+  "last_logged_frame": 500006400,
+  "segments": [
+    {
+      "segment": "original",
+      "expected_start": 0,
+      "expected_end": 80000000,
+      "first_observed_start": 0,
+      "last_observed_end": 79884800,
+      "intervals": 624
+    },
+    {
+      "segment": "recovered",
+      "expected_start": 80000000,
+      "expected_end": 168985600,
+      "first_observed_start": 80000000,
+      "last_observed_end": 168972800,
+      "intervals": 696
+    },
+    {
+      "segment": "continued_169m",
+      "expected_start": 168985600,
+      "expected_end": 226572800,
+      "first_observed_start": 168985600,
+      "last_observed_end": 226572800,
+      "intervals": 450
+    },
+    {
+      "segment": "continued_226m",
+      "expected_start": 226572800,
+      "expected_end": 500006400,
+      "first_observed_start": 226572800,
+      "last_observed_end": 500006400,
+      "intervals": 2137
+    }
+  ],
+  "skipped_gaps": [],
+  "last_interval_goals_per_trial": 11.6015625,
+  "last_rolling_goals_per_trial": 15.720917866492147,
+  "note": "Training episode equivalents, not frozen-policy evaluation. No invented values at missing intervals. Warmup included in first logged original interval."
+}

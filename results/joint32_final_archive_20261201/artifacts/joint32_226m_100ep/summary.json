@@ -1,0 +1,77 @@
+{
+  "checkpoint_frames": 226572800,
+  "checkpoint": "data/checkpoints/joint_nav_32actors_200m/latest_backup_226m.pt",
+  "episodes": 100,
+  "goal_memory": "on",
+  "vision_rate": 0.05,
+  "renderer": "software",
+  "seeds": [
+    70000,
+    80000,
+    90000
+  ],
+  "behavior": {
+    "episodes": 100,
+    "mean_goals_per_episode": 13.45,
+    "median_goals_per_episode": 13.0,
+    "total_goals": 1345,
+    "first_hit_success_rate": 0.75,
+    "mean_first_hit_actions_success_only": 337.36,
+    "mean_first_hit_seconds_success_only": 22.490666666666666,
+    "total_revisits": 1270,
+    "no_goal_episodes": 25,
+    "first_hit_10s_count": 19,
+    "first_hit_10s_rate": 0.19
+  },
+  "return_horizons": {
+    "150": {
+      "legacy": {
+        "actions": 150,
+        "seconds": 10.0,
+        "successes": 1216,
+        "observable_attempts": 1275,
+        "censored_early": 69,
+        "rate": 0.9537254901960784
+      },
+      "full_horizon_at_start": {
+        "eligible": 1150,
+        "successes": 1091,
+        "rate": 0.948695652173913
+      }
+    },
+    "300": {
+      "legacy": {
+        "actions": 300,
+        "seconds": 20.0,
+        "successes": 1261,
+        "observable_attempts": 1271,
+        "censored_early": 73,
+        "rate": 0.99213217938631
+      },
+      "full_horizon_at_start": {
+        "eligible": 964,
+        "successes": 954,
+        "rate": 0.9896265560165975
+      }
+    },
+    "600": {
+      "legacy": {
+        "actions": 600,
+        "seconds": 40.0,
+        "successes": 1270,
+        "observable_attempts": 1270,
+        "censored_early": 74,
+        "rate": 1.0
+      },
+      "full_horizon_at_start": {
+        "eligible": 598,
+        "successes": 598,
+        "rate": 1.0
+      }
+    }
+  },
+  "goal_axis_median_hit_distance_m": {
+    "1": 1.1515216501462464,
+    "-1": 0.12677370005826066
+  }
+}

@@ -1,0 +1,10 @@
+episode,attempt,phase,duration_seconds,path_efficiency,initial_distance_m,path_length_m,quality,selection_basis
+246,0,First Hit,9.133333,0.113353,0.874786,6.563084,ok,same-episode triplet; episode chosen by First Revisit (#1) path_efficiency quantile
+246,1,First Revisit,4.266667,0.419806,1.055641,2.327539,delayed_teleport_trimmed,same-episode triplet; episode chosen by First Revisit (#1) path_efficiency quantile
+246,2,Later Revisits,2.133333,0.55725,0.762891,1.21996,ok,same-episode triplet; episode chosen by First Revisit (#1) path_efficiency quantile
+591,0,First Hit,31.6,0.060172,1.390508,23.169295,ok,same-episode triplet; episode chosen by First Revisit (#1) path_efficiency quantile
+591,1,First Revisit,0.866667,0.677949,0.439559,0.446864,ok,same-episode triplet; episode chosen by First Revisit (#1) path_efficiency quantile
+591,2,Later Revisits,11.866667,0.169066,0.526795,3.896859,ok,same-episode triplet; episode chosen by First Revisit (#1) path_efficiency quantile
+886,0,First Hit,4.666667,0.213775,0.733966,2.830063,ok,same-episode triplet; episode chosen by First Revisit (#1) path_efficiency quantile
+886,1,First Revisit,3.6,0.846346,1.736903,1.933071,delayed_teleport_trimmed,same-episode triplet; episode chosen by First Revisit (#1) path_efficiency quantile
+886,2,Later Revisits,3.466667,0.388131,0.873746,1.99534,delayed_teleport_trimmed,same-episode triplet; episode chosen by First Revisit (#1) path_efficiency quantile

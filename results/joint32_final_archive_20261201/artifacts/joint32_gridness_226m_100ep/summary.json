@@ -1,0 +1,82 @@
+{
+  "checkpoint_frames": 226572800,
+  "episodes": 100,
+  "samples": 135000,
+  "occupied_bins": 398,
+  "bins_with_at_least_20_samples": 385,
+  "mean_bins_per_episode": 204.08,
+  "goal_hits": 1345,
+  "vision_rate": 0.05,
+  "actual_vision_fraction": 0.06108888888888889,
+  "seeds": [
+    70000,
+    80000,
+    90000
+  ],
+  "valid_mean": 512,
+  "mean_gt_037": 31,
+  "minmax_gt_037": 18,
+  "top10": [
+    {
+      "unit": 285,
+      "mean": 0.6727435395943204,
+      "minmax": 0.6407519600250462,
+      "split_half_r": 0.3760400026879479
+    },
+    {
+      "unit": 311,
+      "mean": 0.6332622065271372,
+      "minmax": 0.6153226256894518,
+      "split_half_r": 0.37942126806311777
+    },
+    {
+      "unit": 67,
+      "mean": 0.6320437606300708,
+      "minmax": 0.5520762845880659,
+      "split_half_r": 0.4906718519728465
+    },
+    {
+      "unit": 28,
+      "mean": 0.6076042534024767,
+      "minmax": 0.5104516401606272,
+      "split_half_r": 0.4726260311044734
+    },
+    {
+      "unit": 57,
+      "mean": 0.5863446585421945,
+      "minmax": 0.4990067854892376,
+      "split_half_r": 0.4870589151717377
+    },
+    {
+      "unit": 29,
+      "mean": 0.5587601290997993,
+      "minmax": 0.5388273553834185,
+      "split_half_r": 0.36982111960768005
+    },
+    {
+      "unit": 348,
+      "mean": 0.5551749810060524,
+      "minmax": 0.5523213225104264,
+      "split_half_r": 0.3722623574163558
+    },
+    {
+      "unit": 298,
+      "mean": 0.5379795747517607,
+      "minmax": 0.4863311623353528,
+      "split_half_r": 0.3684746310684682
+    },
+    {
+      "unit": 483,
+      "mean": 0.528503650515306,
+      "minmax": 0.5080539432976477,
+      "split_half_r": 0.3760038664235674
+    },
+    {
+      "unit": 319,
+      "mean": 0.5133012751183308,
+      "minmax": 0.48348567731960723,
+      "split_half_r": 0.3727247812322823
+    }
+  ],
+  "caution": "Descriptive screening only, no shuffle significance. 226M policy trajectories; not a matched-path cross-checkpoint comparison. Signed linear bottleneck, raw occupancy-normalized maps, original scorer. Vision mask RNG follows behavior evaluator."
+}

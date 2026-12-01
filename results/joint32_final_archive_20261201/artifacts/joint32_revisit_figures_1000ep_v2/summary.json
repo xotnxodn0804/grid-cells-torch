@@ -1,0 +1,582 @@
+{
+  "0M": {
+    "frames": 0,
+    "source_dir": "results/joint32_0m_1000ep_full",
+    "first_revisit_success_rate_percent": {
+      "5": 5.32994923857868,
+      "10": 11.96808510638298,
+      "20": 19.64809384164223,
+      "40": 27.969348659003828
+    },
+    "all_revisits_success_rate_percent": {
+      "5": 6.422018348623854,
+      "10": 12.795275590551181,
+      "20": 20.439560439560438,
+      "40": 27.927927927927925
+    },
+    "actions_per_meter": {
+      "First Revisit": {
+        "n": 105,
+        "mean": 406.9939525765129,
+        "median": 279.73508184884975
+      },
+      "All Revisits": {
+        "n": 141,
+        "mean": 386.22458874566615,
+        "median": 254.7345367069311
+      },
+      "quality_counts": {
+        "First Hit::ok": 998,
+        "First Revisit::delayed_teleport_trimmed": 104,
+        "Later Revisits::delayed_teleport_trimmed": 42,
+        "First Revisit::ok": 278,
+        "Later Revisits::ok": 110,
+        "First Hit::unresolved_jump": 2,
+        "First Revisit::near_goal_start_ambiguous": 12,
+        "Later Revisits::unresolved_jump": 5,
+        "First Revisit::unresolved_jump": 12,
+        "Later Revisits::near_goal_start_ambiguous": 7
+      },
+      "excluded_close_or_invalid_duration": 4,
+      "distance_bins": {
+        "First Revisit": [
+          {
+            "lo_m": 0.25,
+            "hi_m": 0.5,
+            "n": 18,
+            "mean_actions": 235.38888888888889,
+            "median_actions": 141.0
+          },
+          {
+            "lo_m": 0.5,
+            "hi_m": 1.0,
+            "n": 47,
+            "mean_actions": 315.97872340425533,
+            "median_actions": 173.0
+          },
+          {
+            "lo_m": 1.0,
+            "hi_m": 1.5,
+            "n": 23,
+            "mean_actions": 358.82608695652175,
+            "median_actions": 271.0
+          },
+          {
+            "lo_m": 1.5,
+            "hi_m": 2.0,
+            "n": 15,
+            "mean_actions": 616.5333333333333,
+            "median_actions": 518.0
+          },
+          {
+            "lo_m": 2.0,
+            "hi_m": 2.5,
+            "n": 2,
+            "mean_actions": 584.0,
+            "median_actions": 584.0
+          },
+          {
+            "lo_m": 2.5,
+            "hi_m": 3.0,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          },
+          {
+            "lo_m": 3.0,
+            "hi_m": 3.6,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          }
+        ],
+        "All Revisits": [
+          {
+            "lo_m": 0.25,
+            "hi_m": 0.5,
+            "n": 23,
+            "mean_actions": 231.47826086956522,
+            "median_actions": 166.0
+          },
+          {
+            "lo_m": 0.5,
+            "hi_m": 1.0,
+            "n": 66,
+            "mean_actions": 294.2121212121212,
+            "median_actions": 165.0
+          },
+          {
+            "lo_m": 1.0,
+            "hi_m": 1.5,
+            "n": 32,
+            "mean_actions": 358.09375,
+            "median_actions": 272.0
+          },
+          {
+            "lo_m": 1.5,
+            "hi_m": 2.0,
+            "n": 18,
+            "mean_actions": 591.6111111111111,
+            "median_actions": 506.0
+          },
+          {
+            "lo_m": 2.0,
+            "hi_m": 2.5,
+            "n": 2,
+            "mean_actions": 584.0,
+            "median_actions": 584.0
+          },
+          {
+            "lo_m": 2.5,
+            "hi_m": 3.0,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          },
+          {
+            "lo_m": 3.0,
+            "hi_m": 3.6,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          }
+        ]
+      }
+    }
+  },
+  "~100M": {
+    "frames": 80000000,
+    "source_dir": "results/joint32_80m_1000ep_v2",
+    "first_revisit_success_rate_percent": {
+      "5": 30.413625304136254,
+      "10": 64.9079754601227,
+      "20": 83.24937027707809,
+      "40": 92.57703081232494
+    },
+    "all_revisits_success_rate_percent": {
+      "5": 40.60512024825446,
+      "10": 75.76214405360135,
+      "20": 92.28321400159109,
+      "40": 97.22735674676525
+    },
+    "actions_per_meter": {
+      "First Revisit": {
+        "n": 707,
+        "mean": 171.68308148079305,
+        "median": 109.120804375418
+      },
+      "All Revisits": {
+        "n": 5602,
+        "mean": 132.18115209778037,
+        "median": 89.4378615605971
+      },
+      "quality_counts": {
+        "First Hit::ok": 995,
+        "First Revisit::ok": 552,
+        "Later Revisits::delayed_teleport_trimmed": 1504,
+        "Later Revisits::ok": 4155,
+        "First Revisit::delayed_teleport_trimmed": 210,
+        "First Revisit::unresolved_jump": 52,
+        "Later Revisits::near_goal_start_ambiguous": 202,
+        "Later Revisits::unresolved_jump": 238,
+        "First Hit::unresolved_jump": 5,
+        "First Revisit::near_goal_start_ambiguous": 15
+      },
+      "excluded_close_or_invalid_duration": 33,
+      "distance_bins": {
+        "First Revisit": [
+          {
+            "lo_m": 0.25,
+            "hi_m": 0.5,
+            "n": 94,
+            "mean_actions": 111.68085106382979,
+            "median_actions": 74.5
+          },
+          {
+            "lo_m": 0.5,
+            "hi_m": 1.0,
+            "n": 245,
+            "mean_actions": 136.5061224489796,
+            "median_actions": 99.0
+          },
+          {
+            "lo_m": 1.0,
+            "hi_m": 1.5,
+            "n": 244,
+            "mean_actions": 158.922131147541,
+            "median_actions": 107.0
+          },
+          {
+            "lo_m": 1.5,
+            "hi_m": 2.0,
+            "n": 116,
+            "mean_actions": 224.47413793103448,
+            "median_actions": 137.5
+          },
+          {
+            "lo_m": 2.0,
+            "hi_m": 2.5,
+            "n": 8,
+            "mean_actions": 203.75,
+            "median_actions": 118.5
+          },
+          {
+            "lo_m": 2.5,
+            "hi_m": 3.0,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          },
+          {
+            "lo_m": 3.0,
+            "hi_m": 3.6,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          }
+        ],
+        "All Revisits": [
+          {
+            "lo_m": 0.25,
+            "hi_m": 0.5,
+            "n": 747,
+            "mean_actions": 89.42704149933066,
+            "median_actions": 60.0
+          },
+          {
+            "lo_m": 0.5,
+            "hi_m": 1.0,
+            "n": 2211,
+            "mean_actions": 104.60696517412936,
+            "median_actions": 75.0
+          },
+          {
+            "lo_m": 1.0,
+            "hi_m": 1.5,
+            "n": 1822,
+            "mean_actions": 117.56970362239298,
+            "median_actions": 90.0
+          },
+          {
+            "lo_m": 1.5,
+            "hi_m": 2.0,
+            "n": 772,
+            "mean_actions": 147.92487046632124,
+            "median_actions": 109.0
+          },
+          {
+            "lo_m": 2.0,
+            "hi_m": 2.5,
+            "n": 49,
+            "mean_actions": 165.73469387755102,
+            "median_actions": 138.0
+          },
+          {
+            "lo_m": 2.5,
+            "hi_m": 3.0,
+            "n": 1,
+            "mean_actions": 106.0,
+            "median_actions": 106.0
+          },
+          {
+            "lo_m": 3.0,
+            "hi_m": 3.6,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          }
+        ]
+      }
+    }
+  },
+  "~200M": {
+    "frames": 226572800,
+    "source_dir": "results/joint32_226m_1000ep_v2",
+    "first_revisit_success_rate_percent": {
+      "5": 75.12254901960785,
+      "10": 91.36868064118372,
+      "20": 97.97724399494311,
+      "40": 99.03713892709766
+    },
+    "all_revisits_success_rate_percent": {
+      "5": 81.84112843355605,
+      "10": 95.7475884244373,
+      "20": 99.1531132711,
+      "40": 99.73544973544973
+    },
+    "actions_per_meter": {
+      "First Revisit": {
+        "n": 743,
+        "mean": 71.60925292155098,
+        "median": 46.724973862556155
+      },
+      "All Revisits": {
+        "n": 12565,
+        "mean": 64.83699880178462,
+        "median": 46.294778554963436
+      },
+      "quality_counts": {
+        "First Hit::ok": 995,
+        "First Revisit::delayed_teleport_trimmed": 206,
+        "Later Revisits::ok": 9314,
+        "Later Revisits::near_goal_start_ambiguous": 424,
+        "Later Revisits::delayed_teleport_trimmed": 3349,
+        "Later Revisits::unresolved_jump": 593,
+        "First Revisit::ok": 559,
+        "First Revisit::unresolved_jump": 41,
+        "First Hit::unresolved_jump": 5,
+        "First Revisit::near_goal_start_ambiguous": 19
+      },
+      "excluded_close_or_invalid_duration": 101,
+      "distance_bins": {
+        "First Revisit": [
+          {
+            "lo_m": 0.25,
+            "hi_m": 0.5,
+            "n": 91,
+            "mean_actions": 48.26373626373626,
+            "median_actions": 35.0
+          },
+          {
+            "lo_m": 0.5,
+            "hi_m": 1.0,
+            "n": 266,
+            "mean_actions": 57.79323308270677,
+            "median_actions": 40.5
+          },
+          {
+            "lo_m": 1.0,
+            "hi_m": 1.5,
+            "n": 251,
+            "mean_actions": 71.41434262948208,
+            "median_actions": 50.0
+          },
+          {
+            "lo_m": 1.5,
+            "hi_m": 2.0,
+            "n": 127,
+            "mean_actions": 77.09448818897638,
+            "median_actions": 61.0
+          },
+          {
+            "lo_m": 2.0,
+            "hi_m": 2.5,
+            "n": 8,
+            "mean_actions": 81.0,
+            "median_actions": 60.0
+          },
+          {
+            "lo_m": 2.5,
+            "hi_m": 3.0,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          },
+          {
+            "lo_m": 3.0,
+            "hi_m": 3.6,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          }
+        ],
+        "All Revisits": [
+          {
+            "lo_m": 0.25,
+            "hi_m": 0.5,
+            "n": 1683,
+            "mean_actions": 43.1437908496732,
+            "median_actions": 32.0
+          },
+          {
+            "lo_m": 0.5,
+            "hi_m": 1.0,
+            "n": 4925,
+            "mean_actions": 51.069238578680206,
+            "median_actions": 39.0
+          },
+          {
+            "lo_m": 1.0,
+            "hi_m": 1.5,
+            "n": 4145,
+            "mean_actions": 60.71797346200241,
+            "median_actions": 48.0
+          },
+          {
+            "lo_m": 1.5,
+            "hi_m": 2.0,
+            "n": 1727,
+            "mean_actions": 71.04748118123915,
+            "median_actions": 60.0
+          },
+          {
+            "lo_m": 2.0,
+            "hi_m": 2.5,
+            "n": 85,
+            "mean_actions": 83.32941176470588,
+            "median_actions": 73.0
+          },
+          {
+            "lo_m": 2.5,
+            "hi_m": 3.0,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          },
+          {
+            "lo_m": 3.0,
+            "hi_m": 3.6,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          }
+        ]
+      }
+    }
+  },
+  "500M": {
+    "frames": 500006400,
+    "source_dir": "results/joint32_500m_1000ep",
+    "first_revisit_success_rate_percent": {
+      "5": 75.11160714285714,
+      "10": 87.75280898876404,
+      "20": 94.32624113475178,
+      "40": 96.88311688311688
+    },
+    "all_revisits_success_rate_percent": {
+      "5": 83.85010335400413,
+      "10": 95.20011600928075,
+      "20": 98.52453291426576,
+      "40": 99.32678821879382
+    },
+    "actions_per_meter": {
+      "First Revisit": {
+        "n": 812,
+        "mean": 75.4317887823279,
+        "median": 40.265651928217636
+      },
+      "All Revisits": {
+        "n": 14135,
+        "mean": 57.373522714801815,
+        "median": 36.605487485456244
+      },
+      "quality_counts": {
+        "First Hit::ok": 988,
+        "First Revisit::ok": 618,
+        "Later Revisits::delayed_teleport_trimmed": 3825,
+        "Later Revisits::ok": 10379,
+        "Later Revisits::near_goal_start_ambiguous": 380,
+        "First Revisit::delayed_teleport_trimmed": 222,
+        "Later Revisits::unresolved_jump": 716,
+        "First Revisit::unresolved_jump": 50,
+        "First Hit::unresolved_jump": 12,
+        "First Revisit::near_goal_start_ambiguous": 16
+      },
+      "excluded_close_or_invalid_duration": 81,
+      "distance_bins": {
+        "First Revisit": [
+          {
+            "lo_m": 0.25,
+            "hi_m": 0.5,
+            "n": 87,
+            "mean_actions": 63.11494252873563,
+            "median_actions": 29.0
+          },
+          {
+            "lo_m": 0.5,
+            "hi_m": 1.0,
+            "n": 268,
+            "mean_actions": 56.22761194029851,
+            "median_actions": 34.0
+          },
+          {
+            "lo_m": 1.0,
+            "hi_m": 1.5,
+            "n": 270,
+            "mean_actions": 80.07407407407408,
+            "median_actions": 46.0
+          },
+          {
+            "lo_m": 1.5,
+            "hi_m": 2.0,
+            "n": 165,
+            "mean_actions": 84.5030303030303,
+            "median_actions": 54.0
+          },
+          {
+            "lo_m": 2.0,
+            "hi_m": 2.5,
+            "n": 22,
+            "mean_actions": 81.4090909090909,
+            "median_actions": 58.0
+          },
+          {
+            "lo_m": 2.5,
+            "hi_m": 3.0,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          },
+          {
+            "lo_m": 3.0,
+            "hi_m": 3.6,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          }
+        ],
+        "All Revisits": [
+          {
+            "lo_m": 0.25,
+            "hi_m": 0.5,
+            "n": 1568,
+            "mean_actions": 40.42602040816327,
+            "median_actions": 25.0
+          },
+          {
+            "lo_m": 0.5,
+            "hi_m": 1.0,
+            "n": 5064,
+            "mean_actions": 46.877369668246445,
+            "median_actions": 33.0
+          },
+          {
+            "lo_m": 1.0,
+            "hi_m": 1.5,
+            "n": 4878,
+            "mean_actions": 56.20746207462074,
+            "median_actions": 42.0
+          },
+          {
+            "lo_m": 1.5,
+            "hi_m": 2.0,
+            "n": 2412,
+            "mean_actions": 64.7636815920398,
+            "median_actions": 51.0
+          },
+          {
+            "lo_m": 2.0,
+            "hi_m": 2.5,
+            "n": 213,
+            "mean_actions": 67.28638497652582,
+            "median_actions": 60.0
+          },
+          {
+            "lo_m": 2.5,
+            "hi_m": 3.0,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          },
+          {
+            "lo_m": 3.0,
+            "hi_m": 3.6,
+            "n": 0,
+            "mean_actions": null,
+            "median_actions": null
+          }
+        ]
+      }
+    }
+  }
+}

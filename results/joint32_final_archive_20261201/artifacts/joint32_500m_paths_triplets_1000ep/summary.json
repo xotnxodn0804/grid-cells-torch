@@ -1,0 +1,33 @@
+{
+  "checkpoint_frames": 500006400,
+  "episodes_scanned": 1000,
+  "goal_y_sign": -1,
+  "jump_threshold_m": 0.15,
+  "near_goal_threshold_m": 0.25,
+  "selection_rule": "Require successful usable attempts #0, #1, #2 in the same episode; choose episodes at ~25th, 50th, 75th percentiles of First Revisit (#1) path_efficiency.",
+  "selected_episodes": [
+    246,
+    591,
+    886
+  ],
+  "median_pre_reward_goal_distance_m": 0.128013869298849,
+  "eligible_episode_count": 744,
+  "quality_counts_first_three_attempts": {
+    "First Hit::ok": 988,
+    "First Hit::unresolved_jump": 12,
+    "First Revisit::delayed_teleport_trimmed": 222,
+    "First Revisit::near_goal_start_ambiguous": 16,
+    "First Revisit::ok": 618,
+    "First Revisit::unresolved_jump": 50,
+    "Later Revisits::delayed_teleport_trimmed": 3825,
+    "Later Revisits::near_goal_start_ambiguous": 380,
+    "Later Revisits::ok": 10379,
+    "Later Revisits::unresolved_jump": 716
+  },
+  "notes": [
+    "Rows are not independently selected anymore: each column is a single episode triplet (#0 First Hit, #1 First Revisit, #2 Later Revisit).",
+    "Figure is intended to visualize within-episode behavioral change after the first goal discovery.",
+    "Path efficiency = endpoint chord / observed path length, using pre-action positions and trimming delayed teleport when detected.",
+    "This is a descriptive figure, not an inferential statistical comparison."
+  ]
+}
